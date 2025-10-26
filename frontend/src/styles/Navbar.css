@@ -1,0 +1,94 @@
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(44, 62, 80, 0.9);
+  color: white;
+  padding: 1rem 3rem;
+  position: -webkit-sticky;
+  position: sticky; 
+  top: 0;
+  z-index: 100;
+  -webkit-backdrop-filter: blur(6px); 
+  backdrop-filter: blur(6px);
+}
+
+.logo {
+  font-weight: bold;
+  cursor: pointer;
+  letter-spacing: 1px;
+}
+
+.nav-right a {
+  margin-left: 2rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-right a:hover {
+  color: #ffdd57;
+}
+
+.logout-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  border-radius: 5px;
+  color: white;
+  margin-left: 2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #ff5f6d;
+  border-color: #ff5f6d;
+} */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111827;
+  padding: 12px 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #22d3ee;
+  cursor: pointer;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #22d3ee;
+}
+
+.logout-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.logout-btn:hover {
+  background-color: #dc2626;
+}
